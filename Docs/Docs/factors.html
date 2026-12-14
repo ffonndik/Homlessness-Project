@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Factors | Homelessness in America</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <span class="site-title">Homelessness in America</span>
+      <a href="index.html">Home</a>
+      <a href="where.html">Where</a>
+      <a href="over-time.html">Over Time</a>
+      <a href="factors.html" class="active">Factors</a>
+      <a href="world.html">World</a>
+      <a href="recommendations.html">Recommendations</a>
+      <a href="about.html">About</a>
+  </nav>
+
+  <main>
+    <h1>What is Homelessness Linked To?</h1>
+    <p>The next question is why some states have more homelessness than others. This page compares each state's homelessness rate to its median rent, how it voted in the 2024 presidential election, and its average temperature. These charts show if two things tend to go together, but they don't prove that one causes the other.</p>
+
+    <section>
+      <h2>Median Rent vs. Homelessness Rate</h2>
+      <iframe src="viz11_rent_scatter.html" height="520" title="Median Rent vs. Homelessness Rate"></iframe>
+      <p>Each dot is a state, and the dots go up from left to right, so states with higher rent tend to have higher homelessness rates. California, Hawaii, Massachusetts, and Washington are all on the right side and high up. All the states where median rent is under $1,000, like West Virginia, Mississippi, Arkansas, and Iowa, have rates below about 16 per 10,000. There are some exceptions though. Vermont has a high rate (52.5) with fairly normal rent ($1,319), while Florida, New Jersey, and Maryland have high rent but rates of only about 11 to 14.</p>
+    </section>
+
+    <section>
+      <h2>2024 Presidential Vote vs. Homelessness Rate</h2>
+      <iframe src="viz12_vote_scatter.html" height="520" title="2024 Presidential Vote vs. Homelessness Rate"></iframe>
+      <p>This chart colors each state by which candidate won it in the 2024 presidential election. Each state's vote share was found by adding up the results from more than 3,000 counties. Most red dots are near the bottom, under about 15 per 10,000, and the highest red dot is Alaska at 36.0. The blue dots are much more spread out, from Virginia at 8.2 up to New York at 72.8, and D.C. is alone in the top right.</p>
+      <p>This does not mean politics causes homelessness. Many of the high-rate blue states, like California, Hawaii, Massachusetts, and Washington, also have the highest rents from the last chart, so cost of living could explain a lot of this pattern.</p>
+    </section>
+
+    <section>
+      <h2>Average Temperature vs. Percent Unsheltered</h2>
+      <iframe src="viz13_temp_scatter.html" height="520" title="Average Temperature vs. Percent Unsheltered"></iframe>
+      <p>Climate could affect whether people stay in shelters or sleep outside. Warmer states (on the right) tend to have a higher percentage of unsheltered people, and cold states like Maine, Vermont, and Wisconsin are under 12%. Oregon and Washington are exceptions, since they have cool average temperatures (about 48&deg;F) but 60.7% and 53.7% of their homeless populations are unsheltered. New York has about the same temperature (45.4&deg;F) but only 4.0% unsheltered, which points to shelter policies and not just weather. D.C. is not included because NOAA does not list it separately.</p>
+    </section>
+
+    <section>
+      <h2>All Factors Together</h2>
+      <iframe src="viz14_parallel.html" height="520" title="All Factors Together"></iframe>
+      <p>This chart puts all the factors together. Each line is a state, and clicking and dragging on any axis highlights a group of states. The darkest red lines (the highest homelessness rates) mostly start near the top of the rent axis, which matches the rent chart. The high-rate states split apart on the unsheltered axis, with New York dropping to the bottom while California and Oregon stay near the top. Dragging over the top of the percent change axis highlights Vermont and Rhode Island, which are two small states that grew the fastest.</p>
+    </section>
+
+    <div class="next">
+      <a class="button" href="world.html">Next: How does the U.S. compare? &rarr;</a>
+    </div>
+
+  </main>
+
+  <footer>
+    Principles of Computing Final Project &middot; Fonkwa Fon-Ndikum &middot; Data sources are listed on the <a href="about.html">About</a> page
+  </footer>
+
+</body>
+</html>

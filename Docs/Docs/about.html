@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Homelessness in America</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <span class="site-title">Homelessness in America</span>
+      <a href="index.html">Home</a>
+      <a href="where.html">Where</a>
+      <a href="over-time.html">Over Time</a>
+      <a href="factors.html">Factors</a>
+      <a href="world.html">World</a>
+      <a href="recommendations.html">Recommendations</a>
+      <a href="about.html" class="active">About</a>
+  </nav>
+
+  <main>
+    <h1>About the Project</h1>
+    <p>This project started with HUD's homelessness counts for each state in 2019 and 2025. On their own, these counts mostly show which states are the biggest. To turn the data into useful information, the counts were combined with state populations to find the homelessness rate per 10,000 residents. The project also calculates the percentage of people who are unsheltered, the percentage in families, and the percent change from 2019 to 2025. Rent, temperature, and election data were added to look for factors linked to homelessness, and OECD data was used to compare the U.S. to other countries.</p>
+    <p>The project was written in Python in Google Colab using the csv, requests, json, pandas, and plotly.express libraries. Each chart was saved as an html file and added to these pages using an iframe.</p>
+
+    <section>
+      <h2>Data Sources</h2>
+      <table>
+        <tr>
+          <th>Data</th>
+          <th>Source</th>
+        </tr>
+        <tr>
+          <td>Homelessness by sheltered status, 2019 and 2025</td>
+          <td><a href="https://www.kff.org/other-health/state-indicator/estimates-of-people-experiencing-homelessness-by-sheltered-status/" target="_blank">KFF (from HUD Point-in-Time counts)</a></td>
+        </tr>
+        <tr>
+          <td>Homelessness by household type, 2019 and 2025</td>
+          <td><a href="https://www.kff.org/state-health-policy-data/state-indicator/estimates-of-homelessness/" target="_blank">KFF (from HUD Point-in-Time counts)</a></td>
+        </tr>
+        <tr>
+          <td>State population, 2025</td>
+          <td><a href="https://www.census.gov/data/datasets/time-series/demo/popest/2020s-state-total.html" target="_blank">U.S. Census Bureau</a></td>
+        </tr>
+        <tr>
+          <td>Median rent by state, 2024</td>
+          <td><a href="https://statranker.org/cities-urban-life/median-gross-rent-by-u-s-state-2024-ranking-of-all-50-states/" target="_blank">U.S. Census Bureau, American Community Survey</a></td>
+        </tr>
+        <tr>
+          <td>Average temperature by state</td>
+          <td><a href="https://www.currentresults.com/Weather/US/average-annual-state-temperatures.php" target="_blank">NOAA, via Current Results</a></td>
+        </tr>
+        <tr>
+          <td>2024 presidential election results by county</td>
+          <td><a href="https://github.com/tonmcg/US_County_Level_Election_Results_08-24" target="_blank">tonmcg on GitHub</a></td>
+        </tr>
+        <tr>
+          <td>National homelessness totals, 2007-2025</td>
+          <td><a href="https://www.congress.gov/crs-product/IF12985" target="_blank">HUD, via the Congressional Research Service</a></td>
+        </tr>
+        <tr>
+          <td>Homelessness in other countries</td>
+          <td><a href="https://ourworldindata.org/grapher/reported-number-of-people-experiencing-homelessness" target="_blank">OECD, via Our World in Data</a></td>
+        </tr>
+        <tr>
+          <td>Country populations</td>
+          <td><a href="https://github.com/apilayer/restcountries" target="_blank">REST Countries data on GitHub</a></td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Created By</h2>
+      <p>Fonkwa Fon-Ndikum</p>
+    </section>
+
+  </main>
+
+  <footer>
+    Principles of Computing Final Project &middot; Fonkwa Fon-Ndikum &middot; Data sources are listed on the <a href="about.html">About</a> page
+  </footer>
+
+</body>
+</html>

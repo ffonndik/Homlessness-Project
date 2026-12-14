@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Where | Homelessness in America</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <span class="site-title">Homelessness in America</span>
+      <a href="index.html">Home</a>
+      <a href="where.html" class="active">Where</a>
+      <a href="over-time.html">Over Time</a>
+      <a href="factors.html">Factors</a>
+      <a href="world.html">World</a>
+      <a href="recommendations.html">Recommendations</a>
+      <a href="about.html">About</a>
+  </nav>
+
+  <main>
+    <h1>Where is Homelessness in America?</h1>
+    <p>The first step is finding which states have the most people experiencing homelessness. This page starts with total counts, then compares states by population, and then looks at who is sleeping in shelters and who is sleeping outside.</p>
+
+    <section>
+      <h2>Total People Experiencing Homelessness by State</h2>
+      <iframe src="viz01_total_map.html" height="520" title="Total People Experiencing Homelessness by State"></iframe>
+      <p>This map shows the total number of people experiencing homelessness in each state in 2025. California (181,934) and New York (145,560) are the only states that are dark red, and every other state is much lighter. The next highest state is Washington with 31,721 people, which is less than a fifth of California. The lightest states are in the middle of the country, and Wyoming has the fewest people with only 535.</p>
+      <p>Bigger states will almost always have bigger totals, so the next map compares homelessness to each state's population.</p>
+    </section>
+
+    <section>
+      <h2>Homelessness per 10,000 Residents</h2>
+      <iframe src="viz02_rate_map.html" height="520" title="Homelessness per 10,000 Residents"></iframe>
+      <p>For this map, each state's count was divided by its population from the Census Bureau, so big and small states can be compared fairly. When population is taken into account, the map looks different. New York (72.8 per 10,000 residents) and Oregon (63.7) are now the darkest states, along with D.C. (74.1), which is too small to see on the map but shows up when hovering. Vermont (52.5) stands out in New England even though it had one of the smallest totals on the first map. Texas and Florida had some of the biggest totals, but they are light on this map at 8.8 and 11.9, and Mississippi has the lowest rate at 4.2.</p>
+    </section>
+
+    <section>
+      <h2>Top 10 States by Homelessness Rate</h2>
+      <iframe src="viz03_top10_rate.html" height="480" title="Top 10 States by Homelessness Rate"></iframe>
+      <p>This bar chart ranks the 10 states with the highest rates. Small states like Vermont, Hawaii, and Alaska make the top 10 even though none of them are in the top 10 for total people. Texas and Florida are not on this chart at all, which shows their large totals mostly come from their large populations. New York is the only state that is near the top for both total people and rate.</p>
+    </section>
+
+    <section>
+      <h2>Sheltered vs. Unsheltered in the 10 States with the Most Homelessness</h2>
+      <iframe src="viz04_shelter_bar.html" height="480" title="Sheltered vs. Unsheltered in the 10 States with the Most Homelessness"></iframe>
+      <p>Not everyone experiencing homelessness is in the same situation. Sheltered means staying in an emergency shelter or transitional housing, and unsheltered means sleeping outside, in a car, or somewhere else not meant for living. In New York and Massachusetts, the sheltered bar is much taller than the unsheltered bar, so almost everyone there is in a shelter. In California, Washington, Oregon, and Arizona it is the opposite, and the unsheltered bar is taller. All four of these are Western states. California's unsheltered bar (115,583) is taller than every other bar except New York's sheltered bar.</p>
+    </section>
+
+    <section>
+      <h2>Percent of People Who Are Unsheltered</h2>
+      <iframe src="viz05_unsheltered_map.html" height="520" title="Percent of People Who Are Unsheltered"></iframe>
+      <p>This map shows the percentage of each state's homeless population that is unsheltered. The darkest states are on the West Coast and Hawaii, with California at 63.5%, Oregon at 60.7%, and Hawaii at 59.2%. The Northeast is the lightest area, with New York at only 4.0% and Massachusetts at 6.2%. Some Southern states are also dark, like Georgia (54.2%), Alabama (53.8%), and Arkansas (53.2%), so this is not only a West Coast problem.</p>
+    </section>
+
+    <section>
+      <h2>Are Families More Likely to Be Sheltered?</h2>
+      <iframe src="viz06_families_scatter.html" height="520" title="Are Families More Likely to Be Sheltered?"></iframe>
+      <p>One reason some states shelter more people could be families with children. In this scatter plot each dot is a state, and bigger dots mean more people experiencing homelessness. The dots go up from left to right, so states where more of the homeless population is families tend to have more people in shelters. Massachusetts is far to the right with 73.3% in families and 93.8% sheltered, and New York is also in the top right with 58.3% in families and 96.0% sheltered. California is in the bottom left with only 14.4% in families and 36.5% sheltered, which means its homeless population is mostly single adults and most of them are unsheltered.</p>
+    </section>
+
+    <div class="next">
+      <a class="button" href="over-time.html">Next: How has it changed? &rarr;</a>
+    </div>
+
+  </main>
+
+  <footer>
+    Principles of Computing Final Project &middot; Fonkwa Fon-Ndikum &middot; Data sources are listed on the <a href="about.html">About</a> page
+  </footer>
+
+</body>
+</html>
